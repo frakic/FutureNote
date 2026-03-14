@@ -10,6 +10,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.1.1" />
     <ProjectReference Include="..\FutureNote.BusinessLogic\FutureNote.BusinessLogic.csproj" />
     <ProjectReference Include="..\FutureNote.Entities\FutureNote.Entities.csproj" />
   </ItemGroup>
